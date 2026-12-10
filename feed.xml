@@ -4,8 +4,15 @@
 <link href="https://miyu9muses.github.io/"/>
 <link rel="self" href="https://miyu9muses.github.io/feed.xml"/>
 <id>https://miyu9muses.github.io/feed.xml</id>
-<updated>2026-12-09T22:39:00+09:00</updated>
+<updated>2026-12-10T10:26:00+09:00</updated>
 <author><name>みゆ</name></author>
+<entry>
+<title>新コーナー「資料館」を開設</title>
+<link href="https://miyu9muses.github.io/research.html"/>
+<id>https://miyu9muses.github.io/history.html#20261210-1</id>
+<updated>2026-12-10T10:26:00+09:00</updated>
+<summary>新しいコーナー「資料館」を開設しました。生成音声の検品法、画像の検品ゲート、検証中のプロンプトの検証軸を収蔵しています。</summary>
+</entry>
 <entry>
 <title>夜間更新（テルプシコラーのポエムと小さな物語第五話を追加）</title>
 <link href="https://miyu9muses.github.io/poem.html"/>
